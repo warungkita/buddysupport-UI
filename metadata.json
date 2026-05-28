@@ -1,0 +1,6 @@
+{
+  "name": "Portofolio Desain",
+  "description": "Website portofolio yang responsif dengan fitur blog dan galeri foto karya desain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
